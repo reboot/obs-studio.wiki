@@ -3,6 +3,7 @@
   * [System Requirements](System-Requirements)
   * [Overview/Quickstart Guide](OBS-Studio-Overview)
   * [Sources Guide](Sources-Guide)
+    * [Bounding Boxes](Bounding-Boxes)
   * [Filters Guide](Filters-Guide)
   * [Keyboard Shortcuts](Keyboard-Shortcuts)
   * [Troubleshooting Guides](Troubleshooting-Guides)
